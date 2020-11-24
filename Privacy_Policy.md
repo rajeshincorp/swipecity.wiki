@@ -1,1 +1,3 @@
-Welcome to the swipecity_privacy_policy wiki!
+Privacy Policy to be uploaded soon.
+
+All rights reserved.
